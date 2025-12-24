@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #f5f3f4;
+}
+li,a,button,input{
+    list-style: none;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    background: none;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+}
+.navigation-list{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    font-size: 18px;
+}
+.navigation-list a{
+    position: relative;
+}
+.navigation-list a::before{
+    content: "";
+    position: absolute;
+    width: 0%;
+    left: 0px;
+    height: 1px;
+    bottom: -5px;
+    transition: 0.8s;
+    background-color: black
+}
+.navigation-list a:hover::before{
+    width: 100%;
+}
+a{
+    color: #12100CB2;
+    font-weight: 100;
+    font-size: 16px;
+}
+a:hover{
+    color: blue;
+}
+.login-btn{
+    padding: 10px 23px;
+    background-color: #12100C;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s backround-color;
+}
+.login-btn:hover{
+    background-color:#a68a56 ;
+}
+.login-btn:active{
+    color: blue;
+}
+/* header end */
+/* hero start */
+.hero{
+    display: flex;
+    max-width: 1400px;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    margin-top: 70px;
+}
+.text-content{
+display: flex;
+flex-direction: column;
+gap: 40px;
+}
+.text-content h1{
+    font-size: 70px;
+    font-weight: 580;
+    text-transform: capitalize;
+}
+.text-content p{
+    font-size: 22px;
+    color: #12100cb2;
+}
+/* hero btn content start */
+.btn-content{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-top: -150px;
+}
+.btn-content button{
+    background-color: #FFAE33;
+    padding: 12px 40px;
+    border-radius: 16px;
+}
+.btn-content .text{
+    color: #12100CB2;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+@media(max-width:500px){
+    header{
+        background-color: blueviolet;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
